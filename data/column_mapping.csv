@@ -1,0 +1,39 @@
+excel1_column,excel2_column
+ID,
+Application,
+Source Istance,Source Oracle Sid
+Source Hostname,Source Cluster Name
+Target Instance,
+Target Hostname,
+Obsolescenza,
+Tibco,
+Datastage,
+REFI Code,App Name
+Nome Sigla Servizio / Progetto,App Description
+Ambiente,Env Name
+Prod/No prod,
+Porta,
+CIAT_Continuity_Level,
+CIAT_Confidentiality,
+TRIBE-UNIT-COE,
+TRIBE-UNIT-COE Resp,
+ITP AP-COE,
+ITP AP-COE Resp,
+ITP AP-COE TEAM,
+ITP AP-COE TEAM Resp,
+Responsabile Applicativo,
+Migration Date,Migration Date
+Replan Date,
+DRY RUN,
+Status Activity,
+Month,
+Notes,
+Change Produzione,
+Macro Categoria,
+Richiesta dismissione,
+Status dismissione,
+Email mandata,
+Richiesta flussi,
+Apertura flussi,
+CFT,
+Confermata,
